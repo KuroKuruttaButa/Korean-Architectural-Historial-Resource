@@ -1,0 +1,52 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a { 
+    text-decoration: none;
+}
+
+/* img {
+
+} */
+
+body {
+    background-color: #f7ebd8;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* From Uiverse.io by ke1221 */ 
+.button {
+    color: #842a31;
+    padding: 0.7em 1.7em;
+    font-size: 18px;
+    border-radius: 0.5em;
+    background: #f7ebd8;
+    cursor: pointer;
+    border: 1px solid #f3e3c9;
+    transition: all 0.3s;
+    box-shadow: 6px 6px 12px #EFDBBB, -6px -6px 12px #ffffff;
+
+    /* Area */
+    margin-top: 25%;
+    margin-left: 39%;
+
+    /* Font Text */
+    font-family: "Fraunces", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings: "SOFT" 50, "WONK" 0;
+    font-size: 34px;
+}
+
+.button:active {
+  color: #f7ebd8;
+  box-shadow: inset 4px 4px 12px #c5c5c5, inset -4px -4px 12px #ffffff;
+}
